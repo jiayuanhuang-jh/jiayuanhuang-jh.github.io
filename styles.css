@@ -56,12 +56,12 @@ sup {
 }
 
 a {
-  color: #1155cc;
-  text-decoration: underline;
+  color: #1a73e8;
+  text-decoration: none;
 }
 
 a:hover {
-  color: #0b3d91;
+  color: #0b57d0;
 }
 
 .publications {
