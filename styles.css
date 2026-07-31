@@ -22,7 +22,7 @@ main {
 
 .site-nav {
   display: flex;
-  gap: 22px;
+  gap: 44px;
   margin: 0 0 44px;
   font-size: 14px;
 }
@@ -30,6 +30,8 @@ main {
 .site-nav a[aria-current="page"] {
   color: #000;
   font-weight: 700;
+  padding-bottom: 3px;
+  border-bottom: 2px solid #000;
 }
 
 h1,
