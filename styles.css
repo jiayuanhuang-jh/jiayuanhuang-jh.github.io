@@ -20,6 +20,18 @@ main {
   padding: 64px 0 90px;
 }
 
+.site-nav {
+  display: flex;
+  gap: 22px;
+  margin: 0 0 44px;
+  font-size: 14px;
+}
+
+.site-nav a[aria-current="page"] {
+  color: #000;
+  font-weight: 700;
+}
+
 h1,
 h2 {
   color: #000;
